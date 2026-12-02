@@ -10,22 +10,6 @@ Small, focused tools that do one thing properly.
 
 ---
 
-## FateMaster
-
-### AI-powered Chinese metaphysics workbench
-
-A deterministic rule engine draws the chart first — **BaZi (Four Pillars)**, **Zi Wei Dou Shu**, **Liu Yao**, **Mei Hua Yi Shu**, **Qi Men Dun Jia**, **Tarot** and the **Chinese Almanac** — then AI reads it back in plain language.
-
-Not one-off horoscopes: it keeps your history, takes follow-up questions, and maps compatibility for marriage, business partnerships and family.
-
-Core readings are free and need no signup.
-
-English · 简体中文 · 繁體中文 · 日本語 · 한국어
-
-### [→ www.fatemaster.ai](https://www.fatemaster.ai)
-
----
-
 ## Bitbead
 
 ### Turn any photo into a printable fuse bead pattern
@@ -41,6 +25,36 @@ English · 简体中文 · 繁體中文 · 日本語 · 한국어
 ### [→ www.bitbead.app](https://www.bitbead.app)
 
 <sub>Public repo: [pomodiary/bitbead.app](https://github.com/pomodiary/bitbead.app)</sub>
+
+---
+
+## WeChat Mini Game Field Notes
+
+### An Agent Skill built from one developer's real shipping log
+
+How a solo developer took a pixel puzzle game from a web page to a WeChat mini game, opened ads, and went from ¥3.65 on day one to about ¥16,000 a week, with no company and no paid traffic.
+
+Filing and verification, the two review rejections and their fixes, ad-revenue requirements and real daily numbers, friend leaderboards through the open data context, level design, analytics and growth. **Every point links back to the original post or article.**
+
+Install it in Claude Code, Codex, Cursor or Gemini CLI and ask in plain language.
+
+简体中文 · English
+
+### [→ pomodiary/wechat-minigame-skill](https://github.com/pomodiary/wechat-minigame-skill)
+
+---
+
+## AI Writing Patterns
+
+### A source-linked library of formulaic AI writing
+
+What people mean by "sounds like AI", across **seven languages**: Chinese, English, Japanese, Korean, German, French and Spanish.
+
+Each pattern is tagged by evidence level (empirical study, editorial observation or open candidate) and comes with counter-examples. No detector scores: no word or punctuation mark proves a text was written by AI.
+
+Open for issues and pull requests.
+
+### [→ pomodiary/ai-writing-patterns](https://github.com/pomodiary/ai-writing-patterns)
 
 ---
 
